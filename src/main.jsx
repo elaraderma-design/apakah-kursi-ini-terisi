@@ -154,16 +154,32 @@ function App() {
             })}
           </div>
 
-          <div className="actions">
-            <button className="primary" onClick={() => setShowAnswer(true)}>
-              {solved ? "✓ Semua Benar" : "Periksa Jawaban"}
-            </button>
-            {showAnswer && (
-              <button className="secondary" onClick={() => setShowAnswer(false)}>Sembunyikan Jawaban</button>
-            )}
-          </div>
-        </section>
-      </section>
+       <div className="actions">
+  <button
+    className="primary"
+    disabled={placedCount < 9}
+    onClick={() => {
+      if (placedCount >= 9) {
+        setShowAnswer(true);
+      }
+    }}
+  >
+    {placedCount < 9
+      ? `Isi ${9 - placedCount} kursi lagi`
+      : solved
+        ? "✓ Semua Benar"
+        : "Periksa Jawaban"}
+  </button>
+
+  {showAnswer && (
+    <button
+      className="secondary"
+      onClick={() => setShowAnswer(false)}
+    >
+      Sembunyikan Jawaban
+    </button>
+  )}
+</div>
 
       <section className="panel clue">
         <span className="eyebrow">PETUNJUK KARAKTER</span>
