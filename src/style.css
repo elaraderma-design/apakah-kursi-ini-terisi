@@ -9,3 +9,13 @@
 .promo-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .25s}
 .promo-card:hover img{transform:scale(1.025)}
 .promo-card span{display:block;padding:11px 13px;font-size:12px;font-weight:800}
+.primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: grayscale(0.5);
+  box-shadow: none;
+}
+
+.primary:not(:disabled) {
+  cursor: pointer;
+}
