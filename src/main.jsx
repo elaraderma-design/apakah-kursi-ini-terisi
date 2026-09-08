@@ -171,7 +171,7 @@ function App() {
         : "Periksa Jawaban"}
   </button>
 
-  {showAnswer && (
+   {showAnswer && (
     <button
       className="secondary"
       onClick={() => setShowAnswer(false)}
@@ -180,6 +180,11 @@ function App() {
     </button>
   )}
 </div>
+
+</section>
+</section>
+
+<section className="panel clue">
 
       <section className="panel clue">
         <span className="eyebrow">PETUNJUK KARAKTER</span>
